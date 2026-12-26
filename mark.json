@@ -7,15 +7,7 @@
         "enabled": true,
         "priority": 1
     },
-    {
-        "key": "wolong",
-        "name": "卧龙资源",
-        "type": 1, "api": "https://wolongzyw.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 2
-    },
-    {
+     {
         "key": "zuida",
         "name": "最大资源",
         "type": 1, "api": "https://api.zuidapi.com/api.php/provide/vod",
